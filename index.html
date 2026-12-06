@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#090d18"><meta name="description" content="Jio WiFi Doctor Pro - network diagnostics and guided optimisation">
+<link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="styles.css">
+<title>Jio WiFi Doctor Pro</title>
+</head>
+<body>
+<div class="app-shell">
+<header class="topbar"><div class="brand"><div class="brand-mark">⌁</div><div><b>Jio WiFi Doctor</b><small>PRO NETWORK SUITE</small></div></div><div class="status-pill"><i></i> LOCAL DIAGNOSTICS</div></header>
+<main>
+<section class="welcome"><div><p class="eyebrow">NETWORK OVERVIEW</p><h1>Your connection,<br><span>under control.</span></h1><p class="muted">Diagnose, understand and improve your home network.</p></div><div class="orb"><div class="orb-inner">⌁</div></div></section>
+<section class="hero-card">
+<div class="hero-head"><div><span class="eyebrow">CONNECTION HEALTH</span><h2 id="healthLabel">Ready to test</h2><p id="healthHint" class="muted">Run a full diagnostic to check your connection.</p></div><div class="score-ring" id="scoreRing"><strong id="score">--</strong><small>/100</small></div></div>
+<div class="metrics">
+<div><span>DOWNLOAD</span><b id="download">--</b><small>Mbps</small></div>
+<div><span>UPLOAD</span><b id="upload">--</b><small>Mbps</small></div>
+<div><span>LATENCY</span><b id="latency">--</b><small>ms</small></div>
+<div><span>JITTER</span><b id="jitter">--</b><small>ms</small></div>
+</div>
+<button class="primary" id="runTest">▶ Run full diagnostic</button><p class="fineprint" id="testStatus">Uses public test endpoints. Results depend on your device and browser.</p>
+</section>
+<section class="section"><div class="section-title"><div><p class="eyebrow">PRO TOOLS</p><h2>Diagnostic centre</h2></div><span class="tag">8 MODULES</span></div>
+<div class="tool-grid">
+<button class="tool" data-action="internet"><span class="tool-icon">◉</span><b>Internet test</b><small>Speed, latency & stability</small></button>
+<button class="tool" data-action="dns"><span class="tool-icon">⌘</span><b>DNS check</b><small>Resolver reachability</small></button>
+<button class="tool" data-action="gateway"><span class="tool-icon">▣</span><b>Router check</b><small>Gateway & local access</small></button>
+<button class="tool" data-action="security"><span class="tool-icon">◇</span><b>Security audit</b><small>Safe setup checklist</small></button>
+<button class="tool" data-action="wifi"><span class="tool-icon">⌁</span><b>Wi-Fi analysis</b><small>Band & signal guidance</small></button>
+<button class="tool" data-action="repair"><span class="tool-icon">✳</span><b>Smart repair</b><small>Guided troubleshooting</small></button>
+<button class="tool" data-action="history"><span class="tool-icon">▤</span><b>Test history</b><small>Local performance log</small></button>
+<button class="tool" data-action="report"><span class="tool-icon">↗</span><b>Network report</b><small>Export your findings</small></button>
+</div></section>
+<section class="section"><div class="section-title"><div><p class="eyebrow">LIVE CHECKS</p><h2>Network status</h2></div><span class="tag" id="onlineTag">CHECKING</span></div>
+<div class="status-list">
+<div class="status-row"><span class="status-icon">◎</span><div><b>Internet reachability</b><small id="internetState">Not tested</small></div><em id="internetBadge" class="neutral">WAITING</em></div>
+<div class="status-row"><span class="status-icon">⌘</span><div><b>DNS resolver</b><small id="dnsState">Not tested</small></div><em id="dnsBadge" class="neutral">WAITING</em></div>
+<div class="status-row"><span class="status-icon">▣</span><div><b>Router gateway</b><small id="gatewayState">Browser access limited</small></div><em id="gatewayBadge" class="neutral">LIMITED</em></div>
+</div></section>
+<section class="section"><div class="section-title"><div><p class="eyebrow">OPTIMISATION GUIDE</p><h2>Recommended actions</h2></div></div>
+<div id="recommendations" class="recommendations"><article><span>01</span><div><b>Start with a clean baseline</b><p>Run the full diagnostic near your JioFiber router, then repeat from the room where speeds are poor.</p></div></article><article><span>02</span><div><b>Compare Wi-Fi bands</b><p>Use 5 GHz near the router for higher speeds; 2.4 GHz may reach farther through walls.</p></div></article><article><span>03</span><div><b>Check the wired connection</b><p>If possible, compare a laptop connected by Ethernet. This separates ISP issues from Wi-Fi issues.</p></div></article></div>
+</section>
+<footer>JIO WIFI DOCTOR PRO <span>v1.0.0 · PRIVACY-FIRST</span></footer>
+</main>
+</div>
+<div class="modal-backdrop" id="modal"><div class="modal"><button class="close" id="closeModal">×</button><p class="eyebrow" id="modalEyebrow">DIAGNOSTIC</p><h2 id="modalTitle">Details</h2><div id="modalBody"></div></div></div>
+<script src="app.js"></script>
+</body></html>
